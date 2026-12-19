@@ -1,95 +1,40 @@
-<!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><title>B1 за столом: план на 4 недели</title>
-<style>
-@font-face{font-family:Forum;src:url(assets/fonts/forum-cyrillic.woff2);unicode-range:U+0400-045F,U+0490-04B1,U+2116}
-@font-face{font-family:Forum;src:url(assets/fonts/forum-latin.woff2)}
-@font-face{font-family:Marck;src:url(assets/fonts/marck-cyrillic.woff2);unicode-range:U+0400-045F,U+0490-04B1}
-@font-face{font-family:Marck;src:url(assets/fonts/marck-latin.woff2)}
-@font-face{font-family:Mont;font-weight:300 700;src:url(assets/fonts/montserrat-cyrillic.woff2);unicode-range:U+0400-045F,U+0490-04B1,U+2116}
-@font-face{font-family:Mont;font-weight:300 700;src:url(assets/fonts/montserrat-latin.woff2)}
-@page{size:A4;margin:13mm 13mm}
-*{box-sizing:border-box}
-body{margin:0;font:400 13pt/1.38 Mont,sans-serif;color:#2A3345;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-h1,h2{font-family:Forum,serif;font-weight:400;margin:0;line-height:1.12}
-h1{font-size:34pt}h2{font-size:21pt;margin:14pt 0 7pt;display:flex;gap:8pt;align-items:center;break-after:avoid}
-.scr{font-family:Marck,cursive;color:#196B8D}
-p{margin:6pt 0 0}
-svg{width:17pt;height:17pt;flex:none;fill:none;stroke:#2D8EB7;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-table{width:100%;border-collapse:collapse;break-inside:avoid}
-th{background:#4D7A45;color:#fff;font-weight:600;text-align:left;padding:5pt 8pt}
-td{padding:5pt 8pt;border-bottom:1px solid #E6E6E1;vertical-align:middle}
-tr:nth-child(even) td{background:#F6F6F3}
-td .i{display:flex;gap:6pt;align-items:center}
-.note{background:#F6F6F3;border-radius:8pt;padding:9pt 12pt;margin-top:8pt}
-li{margin:0 0 5pt}ul{padding-left:16pt;margin:0}
-.hab{display:flex;gap:9pt;margin-bottom:7pt;break-inside:avoid}.hab b{font-weight:600}
-.ph{display:grid;grid-template-columns:1fr 1fr;gap:6pt}
-.ph div{background:#EFEFEB;border-radius:8pt;padding:7pt 10pt;break-inside:avoid}.ph b{display:block;font-weight:600}
-.diary td{height:26pt;border:1px solid #DDDDD6;background:#fff!important}
-.st{display:flex;gap:11pt;align-items:center;margin-top:16pt;background:#2A3345;color:#fff;border-radius:10pt;padding:11pt 14pt;break-inside:avoid;font-size:13pt}
-.st img{width:34pt;height:34pt}.st a{color:#BFE3F3;text-decoration:none;font-weight:600}
-.br{break-before:page}
-</style></head><body>
-<svg style="display:none">
-<symbol id="book" viewBox="0 0 24 24"><path d="M12 6.5C10.3 5 7.6 4.4 3.5 4.5v14c4.100-.1 6.8.5 8.5 2 1.700-1.500 4.4-2.100 8.5-2v-14c-4.100-.1-6.800.5-8.500 2zM12 6.500v14"/></symbol>
-<symbol id="pen" viewBox="0 0 24 24"><path d="m4 20 1-4.6L16.3 4.1a1.9 1.9 0 0 1 2.7 0l.9.9a1.9 1.9 0 0 1 0 2.7L8.6 19zM14.3 6.1l3.6 3.6"/></symbol>
-<symbol id="head" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3.4" y="13.8" width="4.2" height="6.4" rx="1.6"/><rect x="16.4" y="13.8" width="4.2" height="6.4" rx="1.6"/></symbol>
-<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11.6" rx="3"/><path d="M5.4 11.5a6.6 6.6 0 0 0 13.2 0M12 18.2V21M8.8 21h6.4"/></symbol>
-<symbol id="redo" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.4 6M20 4v7h-7"/></symbol>
-<symbol id="words" viewBox="0 0 24 24"><path d="M4 6.5h16v10.4h-9.3L6.5 20.5v-3.6H4zM8 10.3h8M8 13.3h5"/></symbol>
-<symbol id="rest" viewBox="0 0 24 24"><path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 10h1.500a2.500 2.500 0 0 1 0 5H16M8 3v2.500M12 3v2.500"/></symbol>
-<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M12 7v5.4l3.4 2"/></symbol>
-<symbol id="cal" viewBox="0 0 24 24"><rect x="3.6" y="5" width="16.8" height="15.4" rx="2.5"/><path d="M3.6 10h16.8M8 3v4M16 3v4"/></symbol>
-<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></symbol>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>B1 за столом: план на 4 недели</title><style>@font-face{font-family:'Bagel Fat One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/bagelfatone-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/onest-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Onest';font-style:normal;font-weight:300 900;font-display:swap;src:url(assets/fonts/onest-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;font:500 15pt/1.35 Onest,sans-serif;color:#1D1D1B;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:296.5mm;padding:13mm 13mm 11mm;background:#FAFAF7;display:flex;flex-direction:column;gap:7mm;overflow:hidden}.pg+.pg{break-before:page}
+h1,h2{margin:0;font-weight:900;letter-spacing:-.04em;line-height:1.08}h1{font-size:42pt}h2{font-size:28pt}.hl{display:inline-block;background:#FF6B5B;color:#fff;border-radius:3mm;padding:0 3mm 1mm;rotate:-1.5deg}.hl.i{background:#3F3BE0}.hl.l{background:#DDF35E;color:#111}
+.sc{background:#ECF0DA;border-radius:7mm;padding:7mm 8mm 8mm}.sh{display:flex;justify-content:space-between;align-items:end;border-bottom:3.4mm solid #8A6B4F;padding:0 4mm;border-radius:0 0 1.6mm 1.6mm}.sh svg{display:block}
+table{border-collapse:separate;border-spacing:0 2.4mm;width:100%;margin:-2.4mm 0}tr{break-inside:avoid}thead th{text-align:left;padding:0 4mm;font-size:17pt;font-weight:900}thead span{display:inline-block;background:#141414;color:#DDF35E;border-radius:9mm;padding:1mm 5mm}
+tbody th,td{background:#fff;padding:3mm 4mm;vertical-align:middle;height:30.5mm}tbody th{text-align:left;font-size:17pt;font-weight:800;border-radius:5mm 0 0 5mm;width:58mm;white-space:nowrap}tbody th svg,tbody th span{vertical-align:middle;display:inline-block;margin-right:3mm}td:last-child{border-radius:0 5mm 5mm 0}td{width:63mm}td div{display:flex;align-items:center;gap:3mm}td img{width:20mm;height:20mm;border-radius:3mm}
+.ru{display:grid;gap:3mm}.ru div,.wk div{display:flex;align-items:center;gap:5mm;background:#fff;border:.3mm solid #E6E6E0;border-radius:5mm;padding:3mm 4mm}.ru b{display:grid;place-items:center;width:15mm;height:15mm;border-radius:4mm;background:#E2E9BA;font-size:20pt;font-weight:900;flex:none}.ru div:nth-child(2) b{background:#C6B6F3}.ru div:nth-child(3) b{background:#FF6B5B;color:#fff}
+.wk{display:grid;grid-template-columns:1fr 1fr;gap:3mm}.wk b{display:grid;place-items:center;width:13mm;height:13mm;border-radius:4mm;background:#E2E9BA;font-weight:900;flex:none}.wk i{margin-left:auto;width:7mm;height:7mm;border:.6mm solid #8B8B85;border-radius:2mm;flex:none}.wk .t{background:#ECF0DA;border:0;justify-content:center}
+.ad{margin-top:auto;background:#141414;color:#fff;border-radius:7mm;padding:6mm 7mm;display:flex;align-items:center;gap:6mm;text-decoration:none}.ad img{width:20mm;height:20mm;border-radius:50%;background:#fff}.ad b{display:block;font-size:18pt;line-height:1.2;letter-spacing:-.02em}.ad span{font-size:13.5pt}.ad em{font-style:normal;background:#FF6B5B;border-radius:4mm;padding:3mm 5mm;font-weight:800;margin-left:auto;white-space:nowrap}
+</style><style>
+h3{margin:0 0 -3mm;font-size:22pt;font-weight:900;letter-spacing:-.03em;display:flex;align-items:center;gap:4mm}
+.pg{gap:5mm}.note{background:#ECF0DA;border-radius:5mm;padding:4mm 6mm;font-size:13.5pt}
+.t2 tbody th,.t2 td{height:auto;width:auto;padding:2mm 4mm;font-size:13.5pt;font-weight:500;white-space:normal}
+.t2{border-spacing:0 1.4mm;margin:-1.4mm 0}.t2 tbody th{font-weight:800;width:24mm}.t2 thead th{font-size:14pt}
+.t2 td.i{font-size:13.5pt}.t2 td.i>span{display:flex;align-items:center;gap:3mm}
+.t2 svg{flex:none}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:3mm}.ph div{background:#fff;border:.3mm solid #E6E6E0;border-radius:5mm;padding:3mm 4mm;font-size:13.5pt}.ph b{display:block}
+.di td{height:10mm!important;border-bottom:.3mm solid #E6E6E0}
+.ru{gap:2mm}.ru div{font-size:13.5pt;padding:2mm 4mm}.ru b{width:11mm;height:11mm;font-size:16pt}
+</style></head><body><svg width="0" height="0" style="position:absolute"><symbol id="o-kurs" viewBox="0 0 100 100"><rect x="8" y="26" width="84" height="58" rx="8" fill="#3A2B35"/><rect x="14" y="32" width="72" height="46" rx="4" fill="#E1E8F3"/><circle cx="50" cy="55" r="15" fill="#FF6B5B"/><path d="M45 47l13 8-13 8z" fill="#fff"/><path d="M2 84h96l-5 12a6 6 0 0 1-5 4H12a6 6 0 0 1-5-4z" fill="#5D4855"/><rect x="38" y="84" width="24" height="5" rx="2.5" fill="#3A2B35"/></symbol>
+<symbol id="o-kart" viewBox="0 0 100 100"><rect x="24" y="14" width="56" height="50" rx="6" fill="#C6B6F3" transform="rotate(7 52 40)"/><rect x="20" y="20" width="56" height="50" rx="6" fill="#fff" stroke="#141414" stroke-width="2.5" transform="rotate(-5 48 45)"/><path d="M32 35h30M32 44h20" stroke="#3F3BE0" stroke-width="4" stroke-linecap="round" transform="rotate(-5 48 45)"/><path d="M8 54h84v40a6 6 0 0 1-6 6H14a6 6 0 0 1-6-6z" fill="#3F3BE0"/><rect x="34" y="68" width="32" height="16" rx="5" fill="#DDF35E"/></symbol>
+<symbol id="o-audio" viewBox="0 0 100 100"><path d="M18 66V52a32 32 0 0 1 64 0v14" fill="none" stroke="#141414" stroke-width="8" stroke-linecap="round"/><rect x="8" y="58" width="24" height="42" rx="11" fill="#FF6B5B"/><rect x="68" y="58" width="24" height="42" rx="11" fill="#FF6B5B"/><rect x="26" y="62" width="8" height="34" rx="4" fill="#141414"/><rect x="66" y="62" width="8" height="34" rx="4" fill="#141414"/></symbol>
+<symbol id="o-slov" viewBox="0 0 100 100"><rect x="20" y="8" width="60" height="92" rx="6" fill="#B9C86E"/><rect x="20" y="8" width="13" height="92" rx="5" fill="#838E83"/><rect x="42" y="24" width="30" height="30" rx="6" fill="#fff"/><text x="57" y="46" font-size="20" font-weight="900" text-anchor="middle" fill="#141414" font-family="Onest,sans-serif">Aa</text><path d="M44 68h26M44 78h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
+<symbol id="o-tetr" viewBox="0 0 100 100"><rect x="16" y="20" width="58" height="80" rx="7" fill="#FDE8A2" stroke="#141414" stroke-width="2.5"/><path d="M32 42h30M32 54h30M32 66h20" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/><path d="M10 34h12M10 50h12M10 66h12M10 82h12" stroke="#5D4855" stroke-width="4" stroke-linecap="round"/><path d="M80 24l9 4-12 50-10 11-1-14z" fill="#FF6B5B" stroke="#141414" stroke-width="2.2" stroke-linejoin="round"/></symbol>
 </svg>
 
-<h1>B1 за столом <span class="scr">план на 4 недели</span></h1>
-<p>Для тех, кто уже на уровне A2+ и готовится к экзамену. План помогает навести порядок в подготовке, но сдачу не гарантирует.</p>
-<div class="note">Формат экзамена зависит от организации. Перед стартом скачай пробный вариант на сайте своего экзамена.</div>
-
-<h2><svg><use href="#clock"/></svg>Ритм недели</h2>
-<table><tr><th>День</th><th>Что делать</th><th>Время</th></tr>
-<tr><td>Пн</td><td><span class="i"><svg><use href="#book"/></svg>Чтение с таймером</span></td><td>30 мин</td></tr>
-<tr><td>Вт</td><td><span class="i"><svg><use href="#pen"/></svg>Письмо по своей заготовке</span></td><td>30 мин</td></tr>
-<tr><td>Ср</td><td><span class="i"><svg><use href="#head"/></svg>Аудирование с вопросами</span></td><td>30 мин</td></tr>
-<tr><td>Чт</td><td><span class="i"><svg><use href="#mic"/></svg>Говорение: запись и прослушивание</span></td><td>20 мин</td></tr>
-<tr><td>Пт</td><td><span class="i"><svg><use href="#redo"/></svg>Переписать письмо вторника без ошибок</span></td><td>20 мин</td></tr>
-<tr><td>Сб</td><td><span class="i"><svg><use href="#words"/></svg>Слова недели и разбор ошибок</span></td><td>30 мин</td></tr>
-<tr><td>Вс</td><td><span class="i"><svg><use href="#rest"/></svg>Отдых</span></td><td></td></tr></table>
-
-<h2><svg><use href="#cal"/></svg>Темы</h2>
-<table><tr><th>Неделя</th><th>Тема</th><th>Письмо</th><th>Говорение</th></tr>
-<tr><td>1</td><td>Жильё и соседи</td><td>Сообщить о поломке</td><td>Опиши свою квартиру</td></tr>
-<tr><td>2</td><td>Работа и учёба</td><td>Попросить перенести встречу</td><td>Расскажи о своём дне</td></tr>
-<tr><td>3</td><td>Здоровье и спорт</td><td>Извиниться, что не придёшь</td><td>Дай совет другу</td></tr>
-<tr><td>4</td><td>Повтор</td><td>Пробный вариант</td><td>Пробный вариант</td></tr></table>
-
-<h2 class="br"><svg><use href="#mail"/></svg>Заготовка письма</h2>
-<table lang="de"><tr><th lang="ru">Шаг</th><th lang="ru">Официально</th><th lang="ru">Другу</th></tr>
-<tr><td lang="ru">Начало</td><td>Sehr geehrte Damen und Herren,</td><td>Liebe Anna,</td></tr>
-<tr><td lang="ru">Повод</td><td>ich schreibe Ihnen, weil ...</td><td>ich schreibe dir, weil ...</td></tr>
-<tr><td lang="ru">Просьба</td><td>Könnten Sie mir bitte ...?</td><td>Kannst du mir bitte ...?</td></tr>
-<tr><td lang="ru">Причина</td><td>Leider kann ich nicht kommen, denn ...</td><td>Leider kann ich nicht kommen, denn ...</td></tr>
-<tr><td lang="ru">Прощание</td><td>Mit freundlichen Grüßen</td><td>Liebe Grüße</td></tr></table>
-
-<h2><svg><use href="#mic"/></svg>Фразы для говорения</h2>
-<div class="ph">
-<div><b>Ich bin der Meinung, dass ...</b>я считаю, что ...</div>
-<div><b>Da hast du recht, aber ...</b>ты прав, но ...</div>
-<div><b>Wie wäre es, wenn wir ...?</b>а что если мы ...?</div>
-<div><b>Können wir das so machen?</b>можем так сделать?</div></div>
-
-<h2><svg><use href="#words"/></svg>Дневник ошибок</h2>
-<p style="margin:0 0 6pt">Три колонки: как написала, как правильно, почему. В субботу выбери три самые частые ошибки и составь с каждой по два предложения.</p>
-<table class="diary"><tr><th>Как написала</th><th>Как правильно</th><th>Почему</th></tr>
-<tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></table>
-
-<h2 class="br"><svg><use href="#clock"/></svg>5 привычек, которые съедают время</h2>
-<div class="hab"><svg><use href="#clock"/></svg><div><b>Решаешь тесты без таймера.</b> Дома всё получается, а на экзамене не хватает времени. Ставь таймер с первой недели.</div></div>
-<div class="hab"><svg><use href="#mic"/></svg><div><b>Говорение оставляешь на конец.</b> Начни сегодня с минуты голосовых самой себе. Слушать себя неловко, зато сразу слышно, где застреваешь.</div></div>
-<div class="hab"><svg><use href="#mail"/></svg><div><b>Каждое письмо пишешь с нуля.</b> Собери свой набор: начало, просьба, причина, прощание.</div></div>
-<div class="hab"><svg><use href="#head"/></svg><div><b>Слушаешь аудио фоном, пока моешь посуду.</b> Приятно, но один раз в день сядь и ответь на вопросы по тексту.</div></div>
-<div class="hab"><svg><use href="#pen"/></svg><div><b>Читаешь исправления и закрываешь тетрадь.</b> Вернись к письму через два дня и напиши его снова.</div></div>
-
-<div class="st"><img src="media/logo.webp" alt=""><div>Слова и грамматика для середины письма лежат в Stellas.<br><a href="https://stellasdeutsch-dev.github.io/stellas-b1/">Открыть страницу Stellas</a></div></div>
-</body></html>
+<section class="pg"><h1>B1 за столом <span class="hl">план на 4 недели</span></h1>
+<div class="sc"><div class="sh"><svg width="84" height="84" viewBox="0 0 100 100"><use href="#o-kurs"/></svg><svg width="84" height="84" viewBox="0 0 100 100"><use href="#o-kart"/></svg><svg width="84" height="84" viewBox="0 0 100 100"><use href="#o-audio"/></svg><svg width="84" height="84" viewBox="0 0 100 100"><use href="#o-slov"/></svg><svg width="84" height="84" viewBox="0 0 100 100"><use href="#o-tetr"/></svg><svg viewBox="0 0 120 120" width="80" height="80"><ellipse cx="84" cy="22" rx="9" ry="16" transform="rotate(18 84 22)" fill="#FF6B5B"/><ellipse cx="99" cy="35" rx="8" ry="14" transform="rotate(64 99 35)" fill="#FF6B5B"/><circle cx="58" cy="66" r="46" fill="#FF6B5B"/><g fill="none" stroke="#141414" stroke-width="4.2" stroke-linecap="round"><path d="M34 60q7 7 14 0M60 60q7 7 14 0M46 74q8 8 16 0"/></g></svg></div></div>
+<div class="note">Для тех, кто уже на уровне A2+ и готовится к экзамену. План помогает навести порядок в подготовке, но сдачу не гарантирует. Формат экзамена зависит от организации. Перед стартом скачай пробный вариант на сайте своего экзамена.</div>
+<h3>Ритм <span class="hl l">недели</span></h3><table class="t2"><thead><tr><th><span>День</span></th><th><span>Что делать</span></th><th><span>Время</span></th></tr></thead><tbody><tr><th>Пн</th><td><div><svg width="30" height="30" viewBox="0 0 100 100"><use href="#o-kurs"/></svg><span>Чтение с таймером</span></div></td><td>30 мин</td></tr><tr><th>Вт</th><td><div><svg width="30" height="30" viewBox="0 0 100 100"><use href="#o-tetr"/></svg><span>Письмо по своей заготовке</span></div></td><td>30 мин</td></tr><tr><th>Ср</th><td><div><svg width="30" height="30" viewBox="0 0 100 100"><use href="#o-audio"/></svg><span>Аудирование с вопросами</span></div></td><td>30 мин</td></tr><tr><th>Чт</th><td><div><svg width="30" height="30" viewBox="0 0 100 100"><use href="#o-audio"/></svg><span>Говорение: запись и прослушивание</span></div></td><td>20 мин</td></tr><tr><th>Пт</th><td><div><svg width="30" height="30" viewBox="0 0 100 100"><use href="#o-tetr"/></svg><span>Переписать письмо вторника без ошибок</span></div></td><td>20 мин</td></tr><tr><th>Сб</th><td><div><svg width="30" height="30" viewBox="0 0 100 100"><use href="#o-kart"/></svg><span>Слова недели и разбор ошибок</span></div></td><td>30 мин</td></tr><tr><th>Вс</th><td><div><span>Отдых</span></div></td><td></td></tr></tbody></table></section>
+<section class="pg"><h2>Темы <span class="hl i">по неделям</span></h2><table class="t2"><thead><tr><th><span>Неделя</span></th><th><span>Тема</span></th><th><span>Письмо</span></th><th><span>Говорение</span></th></tr></thead><tbody><tr><th>1</th><td>Жильё и соседи</td><td>Сообщить о поломке</td><td>Опиши свою квартиру</td></tr><tr><th>2</th><td>Работа и учёба</td><td>Попросить перенести встречу</td><td>Расскажи о своём дне</td></tr><tr><th>3</th><td>Здоровье и спорт</td><td>Извиниться, что не придёшь</td><td>Дай совет другу</td></tr><tr><th>4</th><td>Повтор</td><td>Пробный вариант</td><td>Пробный вариант</td></tr></tbody></table>
+<h2>Заготовка <span class="hl">письма</span></h2><table class="t2"><thead><tr><th><span>Шаг</span></th><th><span>Официально</span></th><th><span>Другу</span></th></tr></thead><tbody><tr><th>Начало</th><td>Sehr geehrte Damen und Herren,</td><td>Liebe Anna,</td></tr><tr><th>Повод</th><td>ich schreibe Ihnen, weil ...</td><td>ich schreibe dir, weil ...</td></tr><tr><th>Просьба</th><td>Könnten Sie mir bitte ...?</td><td>Kannst du mir bitte ...?</td></tr><tr><th>Причина</th><td>Leider kann ich nicht kommen, denn ...</td><td>Leider kann ich nicht kommen, denn ...</td></tr><tr><th>Прощание</th><td>Mit freundlichen Grüßen</td><td>Liebe Grüße</td></tr></tbody></table>
+<h2>Фразы <span class="hl l">для говорения</span></h2><div class="ph"><div><b>Ich bin der Meinung, dass ...</b>я считаю, что ...</div><div><b>Da hast du recht, aber ...</b>ты прав, но ...</div><div><b>Wie wäre es, wenn wir ...?</b>а что если мы ...?</div><div><b>Können wir das so machen?</b>можем так сделать?</div></div></section>
+<section class="pg"><h2>Дневник <span class="hl i">ошибок</span></h2><div class="note">Три колонки: как написала, как правильно, почему. В субботу выбери три самые частые ошибки и составь с каждой по два предложения.</div><table class="t2 di"><thead><tr><th><span>Как написала</span></th><th><span>Как правильно</span></th><th><span>Почему</span></th></tr></thead><tbody><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td></tr></tbody></table>
+<h2>5 привычек, <span class="hl">которые съедают время</span></h2><div class="ru"><div><b>1</b><span><strong>Решаешь тесты без таймера.</strong> Дома всё получается, а на экзамене не хватает времени. Ставь таймер с первой недели.</span></div><div><b>2</b><span><strong>Говорение оставляешь на конец.</strong> Начни сегодня с минуты голосовых самой себе. Слушать себя неловко, зато сразу слышно, где застреваешь.</span></div><div><b>3</b><span><strong>Каждое письмо пишешь с нуля.</strong> Собери свой набор: начало, просьба, причина, прощание.</span></div><div><b>4</b><span><strong>Слушаешь аудио фоном, пока моешь посуду.</strong> Приятно, но один раз в день сядь и ответь на вопросы по тексту.</span></div><div><b>5</b><span><strong>Читаешь исправления и закрываешь тетрадь.</strong> Вернись к письму через два дня и напиши его снова.</span></div></div>
+<a class="ad" href="https://stellasdeutsch-dev.github.io/stellas-b1/"><img src="media/logo.webp" alt=""><div><b>Stellas</b><span>Слова и грамматика для середины письма</span></div><em>Посмотреть</em></a></section></body></html>
